@@ -1,5 +1,3 @@
-# Sidebar
-* A
+# Non-testing pages
+### Please don't edit!
 * [Home](Home)
-* [Public](Public)
-  * [Test](Public%20Test)
